@@ -28,7 +28,7 @@ The project is organised into separate directories to keep the frontend, backend
 - **README.md** - Project documentation
 
 ## 5. Installation & Setup
-'*'Installation and setup instructions will be added as the application is developed
+*Installation and setup instructions will be added as the application is developed
 
 ## 6. Development Progress
 - [x] Initial project structure created
