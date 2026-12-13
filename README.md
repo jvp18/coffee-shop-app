@@ -34,7 +34,7 @@ The project is organised into separate directories to keep the frontend, backend
 - [x] Initial project structure created
 - [x] Git repository initialised and pushed to GitHub
 - [x] Project overview and key features documented
-- [ ] Design and implement the database
+- [x] Design and implement the database
 - [ ] Develop the backend using Python and Flask
 - [ ] Develop the customer-facing frontend
 - [ ] Develop the admin inventory management interface
