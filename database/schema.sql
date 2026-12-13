@@ -49,6 +49,7 @@ CREATE TABLE cart_items (
 	product_id INT NOT NULL,
 	quantity INT UNSIGNED NOT NULL CHECK (quantity > 0),
 	FOREIGN KEY(cart_id) REFERENCES carts(cart_id),
-	FOREIGN KEY(product_id) REFERENCES products(product_id)
+	FOREIGN KEY(product_id) REFERENCES products(product_id),
+	UNIQUE (cart_id, product_id)
 );
 
